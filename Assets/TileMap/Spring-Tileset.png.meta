@@ -1,0 +1,3124 @@
+fileFormatVersion: 2
+guid: b825b598745b76a4684f20a22190ec45
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spring-Tileset_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 515f9ed1ebc77b746b871c3ff9f8e477
+      internalID: 1477482318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_33
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3157c2531d6b7f4885d27ea6d73ee4c
+      internalID: -682385869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_34
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509c534a8b5aa5b4e9c528baa4ff34e3
+      internalID: -198215627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd84a29507078134e8023e31e353373f
+      internalID: -415569276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0ca5e5ed85d1f641aa4e871357870db
+      internalID: 1303719212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_37
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3a04f56e02d9ee4aa3a96d27125c4f6
+      internalID: -1798348518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_38
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d453f3cbb511c439535e8b66d2eebe
+      internalID: 173745825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_39
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e369d867e803ce942844dc80ad0a0f8d
+      internalID: -254503592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_40
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4eca2c0f66dec44892a2d8cfd2d02ac
+      internalID: 1740792220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d3efa6cfe1f1a0499bd68e55e9a4d0c
+      internalID: 1053344603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf0e590053824a4984626fe267424cb
+      internalID: -581921862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_43
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1886945c907ae247b859e8ec688f42e
+      internalID: -2003513823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_44
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42dcd79c5ce77074e9f187c3861ee46d
+      internalID: -1910554609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_45
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 480
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 663f5dec01e422a4d8e95136f7f69b47
+      internalID: -1399146160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614111717f5698f4b8296c5e5bbbffd0
+      internalID: 1608878579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_48
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47e3d057d3578cb4182370a2e14c8ee4
+      internalID: 1531897898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_49
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f839939ca6e8fa4b82875317c098d05
+      internalID: 987262076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_50
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec604109a534ed74a8c307f79582d34d
+      internalID: 423542887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_51
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2966fcf8a76f6b4d83085e7a4b6aea4
+      internalID: 1006886591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_52
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ce390ae00442c41988ef312db30369
+      internalID: -1442893732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_53
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13fd25de63af5834dba56773358ef48a
+      internalID: 1835326617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_54
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f26e5aafef0a7468589eef216c9d15
+      internalID: 182365274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_55
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b9fff055af1616439204753ef07b075
+      internalID: 502073919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_56
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faf1bbea7c4c71f4d8133bc52e3a114c
+      internalID: 28994151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_57
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a38b3ea8ca856b4ea0c3c81386fe644
+      internalID: -1760715197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_58
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5181cb13cc7b23045b5b8730fbfd5ea7
+      internalID: -1196459869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_59
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 421f90d9099314a40b3b6a69a793baf1
+      internalID: 453387662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_60
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce605a960c9a9e64f86145f219aa4c56
+      internalID: -1749237066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 535589466a73c2d47b54562bed97acfd
+      internalID: 835082546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_72
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23199fd91b27b75438952d9e89948af1
+      internalID: 331792724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_73
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a3ad805aeb5f9c46b1a4ace3f5fca42
+      internalID: -202711779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_74
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef209b094ac8f444c943448f6a9c1dd6
+      internalID: 1967900072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_75
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b64539e0f4b6f2f45b7b4d944a4ecd5b
+      internalID: 953855157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_76
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5513550bec8c2324d976b889f0774205
+      internalID: -1265993671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_77
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28836a6cb63290844bc127ab406c89ce
+      internalID: 292963057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_78
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7da605e8486d07c478da6bd4fbc1325d
+      internalID: 1881912683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_79
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4af58c6f6cfc8409abca7f6fb8cf15
+      internalID: 470534856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_80
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a37c29fcb19dc2c49a6230268e01f4cd
+      internalID: -1627022812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_81
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b7116ad0f29e284d83af76ba6b4e684
+      internalID: 514306389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_82
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73fe880b12c59db479cd469580ce5bd9
+      internalID: -558652423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_93
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5686d376c3706fa45a405a5ca6b4def6
+      internalID: 2143121478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_94
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 987fc6b75ea89714ab1694aa96cc55c1
+      internalID: 1852132235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_95
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b01405b4dff20cf4daf0a7f4206ceacb
+      internalID: 954671929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_96
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e7d5f1c97352a1478bdc249565384ef
+      internalID: -479835768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_97
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b490b4977bb3aea488880a466bcb7ce2
+      internalID: 426012262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_98
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c14d22474a4a9144aada1bd5e51b7daf
+      internalID: 1451778244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_99
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66287a12c0f3c9d4db9fdbb6fc473d68
+      internalID: -216663020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_100
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d5425e01f50954bb129242773d5ac2
+      internalID: -302179060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_101
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4929bf0e45375554a93734872e5e6fb6
+      internalID: -1997124256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_102
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c361530ead95607499312ad6d50c9ff0
+      internalID: 939150406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_103
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 432
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e152952a6ca64e4ab94547b863914dd
+      internalID: 1430054558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_114
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf509795e264af40af0f4698877bf68
+      internalID: -645509225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_115
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f68bab683777274684246b7145659ba
+      internalID: -46546129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_116
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd1158b4cba513342ab2a70ce9f9b9ad
+      internalID: -613282604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_117
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 107174b73e442c544a39fd0f3e464f6c
+      internalID: -885498263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_118
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6f7ba32bcc88a944baee8e900431031
+      internalID: 1269989801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_119
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1caa48bda30ac94ea212ba0ea3d5784
+      internalID: -1840088407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_120
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a33c45f40ab735459dbc2967b1b08d8
+      internalID: 1850600701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_121
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c27a4c43231f2444c921220b21e92e37
+      internalID: -1200285648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_122
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70782efbeaf889840ad5f5fd350b77f9
+      internalID: 1441019470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_139
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99420e0d0c77d6d4bb3f2adb86deaf8c
+      internalID: -1516758054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_140
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 400
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 361b6d1e3c6d94448b8e6a1095029938
+      internalID: 882485509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_141
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 400
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2662dcced4d93e745928cb76356177fa
+      internalID: -1972717419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_142
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 400
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 911117726bdc25149808c6200f0e2a28
+      internalID: -197164874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_143
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 400
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1390339a3c4f96a478153ce598816de3
+      internalID: -1955769820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_144
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 400
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbfbf187dd5c3fa4aac705a883f1f82f
+      internalID: -413621645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_145
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 400
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cbe0383ed7a0c247afbac19002cf67e
+      internalID: -495318182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_146
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 400
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f557604835bf38b48990ca9807f519b4
+      internalID: 2115060424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_163
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 110178e4a5400d64da3935f92e4119ef
+      internalID: -711698148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_164
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dc27a221b27a86499d45c3330b11dab
+      internalID: 1840126092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_165
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab0b89af6a5e6d64ba75c31de1ebd651
+      internalID: 781319229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_166
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e511b42537a4e5140aefd33d07cce682
+      internalID: 1124288557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_167
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 327bc7d62a1a36a4fa15ba7201bdd271
+      internalID: -1205838554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_184
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fdcc511a9620fb4e8fe15720b6d03b7
+      internalID: 1400713991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_185
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3978c6f1d8ae9a640a297f4514f1ed68
+      internalID: -1330952661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_186
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab163fb858814664295b238dd71f9289
+      internalID: 1453047608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_243
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 336
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aac00b9cb46dd624ea68822211b31869
+      internalID: -500889042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_250
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 336
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 441d5de81e2966c4bba0337869f6bf11
+      internalID: -249193676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_313
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 48
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe919bf7c1a10b4e9011ec49e746bf4
+      internalID: 1021607753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_316
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 288
+        width: 48
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 674c2b63e43e2b149b010c6d02e6d592
+      internalID: 1997220885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_319
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 48
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe786bb09b232104f827f39504637ca6
+      internalID: -906256903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_322
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 288
+        width: 48
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd5cd3d01376904bb5a75394e4ec641
+      internalID: 691756791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_331
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 288
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86f69312b4b2ba044a05fcc4cdfc6c88
+      internalID: 1139327099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_333
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 288
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b4a58a5218d7e74f9e0541696b4a8a3
+      internalID: -1379891995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_334
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 272
+        width: 16
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 937a3766a51232242b4073e7cdab95ea
+      internalID: 1106009681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_335
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b48e16a78af9c4740a8e62349cdb9704
+      internalID: 413846678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_337
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 272
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd4f07e0262daf44d9d10527655c23bc
+      internalID: 1562617398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_339
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 639fd78619e241d4080e1027dd3d3630
+      internalID: -838732710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_343
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 190f29f69ace7354fb60e60bdf486cca
+      internalID: 1060091618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_346
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1a95f9c7402b084f81133b3118a5cc8
+      internalID: -2135446562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_347
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c939d16ac8f3a1c41a95c3013c0219fe
+      internalID: -699076082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_350
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5237f9b8f8647438f35f373f152351
+      internalID: 2145077862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_352
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 272
+        width: 80
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73e0e754c1b37a54ba48f1b4cfbccf78
+      internalID: -1428953412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_357
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 272
+        width: 16
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dc3984f08d97bf4eaedc587ca190992
+      internalID: 1330278203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_361
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad71a4c988e92948b042b7aaed7b95d
+      internalID: -1103313203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_362
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0131199096aea2640885be857c9f7dfc
+      internalID: -509399450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_363
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f4d45c9e28a8fe4fab0da15a1a4ade0
+      internalID: 1464028268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_365
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12151ee571f828243ba9b106709d8d86
+      internalID: 2085419978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_366
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 256
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64f158b752f13b04eac231092e2907ed
+      internalID: 1359928303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_368
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2108aa30dc7ce74f9d526f6ab32b375
+      internalID: -101569731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_369
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305d4d56db949604fbea2d32febd92ce
+      internalID: 903264870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_370
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cf3653bf8a01824699779649662d321
+      internalID: -1817280672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_371
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e72fb13d61a484c8f39a10a4029bd1
+      internalID: 743260418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_373
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7978a1ba3252df34c82021f7e21f04cb
+      internalID: 700548794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_388
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e60e327935edfe44b4e5815270eb628
+      internalID: 1946603800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_389
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eed81e747af9dd4b99da5fbc79618d6
+      internalID: -1076577726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_406
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 240
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24360b709ca6179419735ef846bb8c0c
+      internalID: -1508300726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_410
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 240
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2450738766c557540a63246b8a8397ad
+      internalID: -1180953580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_412
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 240
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dc31b326b6389e4e82cd093919566a5
+      internalID: -1222827775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_414
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 240
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed6bd7524f7873b45a45020c7a554720
+      internalID: 989865412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_416
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 240
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa1cde4a5805fd54e832de42b7837e1c
+      internalID: 505678474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_418
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 240
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 933f586e64447a24cb79a3485baca4a6
+      internalID: 2126267786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_419
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63250d32823fb954e980817ad474a795
+      internalID: -390244019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_420
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8a242267e1eaba429e9097b18a5b76b
+      internalID: -863958762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_425
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb840897a57357a4e894a585b6c5f9f5
+      internalID: 368819249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_426
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea7bc78cc78ebd344b5b4f2ab11d3270
+      internalID: -1284952827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spring-Tileset_427
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 208
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a38bd3c6052d3234fba4d88166c01f8b
+      internalID: 802552359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9375a82a66288004ebe14b575fa5cbcc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":32.0,"y":32.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Spring-Tileset_0: -1985991645
+      Spring-Tileset_1: -1973483226
+      Spring-Tileset_10: 356614646
+      Spring-Tileset_100: -302179060
+      Spring-Tileset_101: -1997124256
+      Spring-Tileset_102: 939150406
+      Spring-Tileset_103: 1430054558
+      Spring-Tileset_104: -1894117481
+      Spring-Tileset_105: 635636595
+      Spring-Tileset_106: -2016302231
+      Spring-Tileset_107: 1284435835
+      Spring-Tileset_108: 123699656
+      Spring-Tileset_109: -58321282
+      Spring-Tileset_11: 2086525850
+      Spring-Tileset_110: 1895178788
+      Spring-Tileset_111: -939462165
+      Spring-Tileset_112: -1244083139
+      Spring-Tileset_113: -1124599237
+      Spring-Tileset_114: -645509225
+      Spring-Tileset_115: -46546129
+      Spring-Tileset_116: -613282604
+      Spring-Tileset_117: -885498263
+      Spring-Tileset_118: 1269989801
+      Spring-Tileset_119: -1840088407
+      Spring-Tileset_12: 766295861
+      Spring-Tileset_120: 1850600701
+      Spring-Tileset_121: -1200285648
+      Spring-Tileset_122: 1441019470
+      Spring-Tileset_123: 1738299477
+      Spring-Tileset_124: -560057778
+      Spring-Tileset_125: 1926863328
+      Spring-Tileset_126: 1006120518
+      Spring-Tileset_127: 1051213768
+      Spring-Tileset_128: -603992471
+      Spring-Tileset_129: 67975241
+      Spring-Tileset_13: -951139815
+      Spring-Tileset_130: 1419512319
+      Spring-Tileset_131: 1824098951
+      Spring-Tileset_132: 696633738
+      Spring-Tileset_133: 223155564
+      Spring-Tileset_134: -984628473
+      Spring-Tileset_135: 631437619
+      Spring-Tileset_136: 1650619586
+      Spring-Tileset_137: -1800605272
+      Spring-Tileset_138: -1653764733
+      Spring-Tileset_139: -1516758054
+      Spring-Tileset_14: -854188159
+      Spring-Tileset_140: 882485509
+      Spring-Tileset_141: -1972717419
+      Spring-Tileset_142: -197164874
+      Spring-Tileset_143: -1955769820
+      Spring-Tileset_144: -413621645
+      Spring-Tileset_145: -495318182
+      Spring-Tileset_146: 2115060424
+      Spring-Tileset_147: 1011955490
+      Spring-Tileset_148: 2139304319
+      Spring-Tileset_149: -1083608791
+      Spring-Tileset_15: 1841160234
+      Spring-Tileset_150: 1423026932
+      Spring-Tileset_151: -1491728446
+      Spring-Tileset_152: 2012728788
+      Spring-Tileset_153: -1376955429
+      Spring-Tileset_154: 1685783059
+      Spring-Tileset_155: 2125136290
+      Spring-Tileset_156: -402827473
+      Spring-Tileset_157: -696215266
+      Spring-Tileset_158: -2113133
+      Spring-Tileset_159: -12714020
+      Spring-Tileset_16: -3342409
+      Spring-Tileset_160: -1581446933
+      Spring-Tileset_161: 1841314169
+      Spring-Tileset_162: -2050014359
+      Spring-Tileset_163: -711698148
+      Spring-Tileset_164: 1840126092
+      Spring-Tileset_165: 781319229
+      Spring-Tileset_166: 1124288557
+      Spring-Tileset_167: -1205838554
+      Spring-Tileset_168: -1312282599
+      Spring-Tileset_169: -1446665632
+      Spring-Tileset_17: 614140958
+      Spring-Tileset_170: -791366228
+      Spring-Tileset_171: -2133466562
+      Spring-Tileset_172: 2058355201
+      Spring-Tileset_173: 480314178
+      Spring-Tileset_174: 1263691117
+      Spring-Tileset_175: 1507619998
+      Spring-Tileset_176: -1213935843
+      Spring-Tileset_177: -1005495826
+      Spring-Tileset_178: -1094955411
+      Spring-Tileset_179: 1353656635
+      Spring-Tileset_18: 869027843
+      Spring-Tileset_180: -769118834
+      Spring-Tileset_181: 1389955344
+      Spring-Tileset_182: -674442695
+      Spring-Tileset_183: 1222075802
+      Spring-Tileset_184: 1400713991
+      Spring-Tileset_185: -1330952661
+      Spring-Tileset_186: 1453047608
+      Spring-Tileset_187: -1016692365
+      Spring-Tileset_188: -155353915
+      Spring-Tileset_189: 1533937351
+      Spring-Tileset_19: 361025675
+      Spring-Tileset_190: 45233615
+      Spring-Tileset_191: 1902867762
+      Spring-Tileset_192: -1489900549
+      Spring-Tileset_193: 452205577
+      Spring-Tileset_194: -1266779192
+      Spring-Tileset_195: 2112140323
+      Spring-Tileset_196: 894630946
+      Spring-Tileset_197: -728590875
+      Spring-Tileset_198: -2141272514
+      Spring-Tileset_199: -1791126353
+      Spring-Tileset_2: -470719525
+      Spring-Tileset_20: -282065329
+      Spring-Tileset_200: -590465989
+      Spring-Tileset_201: -2132899547
+      Spring-Tileset_202: -118939601
+      Spring-Tileset_203: 2005350259
+      Spring-Tileset_204: -2055903838
+      Spring-Tileset_205: 387378925
+      Spring-Tileset_206: 1783154371
+      Spring-Tileset_207: -645992008
+      Spring-Tileset_208: 1722619516
+      Spring-Tileset_209: -761688272
+      Spring-Tileset_21: 1718932156
+      Spring-Tileset_210: 2112521898
+      Spring-Tileset_211: 2096955256
+      Spring-Tileset_212: 1808869922
+      Spring-Tileset_213: 712767867
+      Spring-Tileset_214: -1885613998
+      Spring-Tileset_215: 386021304
+      Spring-Tileset_216: -1057318741
+      Spring-Tileset_217: 775374617
+      Spring-Tileset_218: -1547113697
+      Spring-Tileset_219: -31637020
+      Spring-Tileset_22: -735536342
+      Spring-Tileset_220: -422806847
+      Spring-Tileset_221: -156361361
+      Spring-Tileset_222: 926644110
+      Spring-Tileset_223: -1583486814
+      Spring-Tileset_224: -1834091993
+      Spring-Tileset_225: -1931679328
+      Spring-Tileset_226: -1049026948
+      Spring-Tileset_227: -1775768563
+      Spring-Tileset_228: -430927179
+      Spring-Tileset_229: 1474537297
+      Spring-Tileset_23: 745014323
+      Spring-Tileset_230: -1203339843
+      Spring-Tileset_231: -1111473191
+      Spring-Tileset_232: 1499052675
+      Spring-Tileset_233: -990364207
+      Spring-Tileset_234: -1049142828
+      Spring-Tileset_235: -1973715332
+      Spring-Tileset_236: 104235907
+      Spring-Tileset_237: -1338293271
+      Spring-Tileset_238: 1657881922
+      Spring-Tileset_239: -1232395725
+      Spring-Tileset_24: -1150686507
+      Spring-Tileset_240: 295896378
+      Spring-Tileset_241: 1577224849
+      Spring-Tileset_242: -709457587
+      Spring-Tileset_243: -500889042
+      Spring-Tileset_244: 1735040769
+      Spring-Tileset_245: 1063846484
+      Spring-Tileset_246: -924686303
+      Spring-Tileset_247: 1582638864
+      Spring-Tileset_248: 287579764
+      Spring-Tileset_249: -1141776071
+      Spring-Tileset_25: 1116206407
+      Spring-Tileset_250: -249193676
+      Spring-Tileset_251: 1992759601
+      Spring-Tileset_252: 651723497
+      Spring-Tileset_253: 1978875630
+      Spring-Tileset_254: -1514054706
+      Spring-Tileset_255: 1025272554
+      Spring-Tileset_256: -1264886716
+      Spring-Tileset_257: -2065005826
+      Spring-Tileset_258: 2144465111
+      Spring-Tileset_259: -491458438
+      Spring-Tileset_26: -1708469776
+      Spring-Tileset_260: -110770330
+      Spring-Tileset_261: 507328299
+      Spring-Tileset_262: -827293332
+      Spring-Tileset_263: -460914456
+      Spring-Tileset_264: -222595881
+      Spring-Tileset_265: -395062984
+      Spring-Tileset_266: -1303342619
+      Spring-Tileset_267: 1662740821
+      Spring-Tileset_268: -593079669
+      Spring-Tileset_269: 1227401604
+      Spring-Tileset_27: -667828406
+      Spring-Tileset_270: 1005529911
+      Spring-Tileset_271: -472646851
+      Spring-Tileset_272: 1607236897
+      Spring-Tileset_273: 1747389659
+      Spring-Tileset_274: -1229840466
+      Spring-Tileset_275: -1650946763
+      Spring-Tileset_276: -922158405
+      Spring-Tileset_277: 1820076510
+      Spring-Tileset_278: -205297342
+      Spring-Tileset_279: -2139149905
+      Spring-Tileset_28: -858597204
+      Spring-Tileset_280: -67009166
+      Spring-Tileset_281: -1766536626
+      Spring-Tileset_282: -484877229
+      Spring-Tileset_283: 1285556087
+      Spring-Tileset_284: 825317692
+      Spring-Tileset_285: 426184605
+      Spring-Tileset_286: 258960281
+      Spring-Tileset_287: 1221106571
+      Spring-Tileset_288: -1780376705
+      Spring-Tileset_289: -725993820
+      Spring-Tileset_29: 65130061
+      Spring-Tileset_290: 733404868
+      Spring-Tileset_291: 1725579122
+      Spring-Tileset_292: -870573016
+      Spring-Tileset_293: 1184585481
+      Spring-Tileset_294: -345411630
+      Spring-Tileset_295: -1190762584
+      Spring-Tileset_296: -1750308076
+      Spring-Tileset_297: -1854076622
+      Spring-Tileset_298: -831039081
+      Spring-Tileset_299: -1921378810
+      Spring-Tileset_3: -634235661
+      Spring-Tileset_30: 1838110431
+      Spring-Tileset_300: -617238428
+      Spring-Tileset_301: 285413463
+      Spring-Tileset_302: -586332851
+      Spring-Tileset_303: 77783904
+      Spring-Tileset_304: 397856608
+      Spring-Tileset_305: 422715083
+      Spring-Tileset_306: -556332960
+      Spring-Tileset_307: -1098930144
+      Spring-Tileset_308: -1864969299
+      Spring-Tileset_309: 1671615182
+      Spring-Tileset_31: 577856613
+      Spring-Tileset_310: 89078529
+      Spring-Tileset_311: -2039835944
+      Spring-Tileset_312: 641493657
+      Spring-Tileset_313: 1021607753
+      Spring-Tileset_314: -1760971826
+      Spring-Tileset_315: -480617160
+      Spring-Tileset_316: 1997220885
+      Spring-Tileset_317: -1925485655
+      Spring-Tileset_318: -1259482022
+      Spring-Tileset_319: -906256903
+      Spring-Tileset_32: 1477482318
+      Spring-Tileset_320: -397327029
+      Spring-Tileset_321: -2049486308
+      Spring-Tileset_322: 691756791
+      Spring-Tileset_323: -574299776
+      Spring-Tileset_324: -1201934435
+      Spring-Tileset_325: -1542703868
+      Spring-Tileset_326: -32196127
+      Spring-Tileset_327: 1627612121
+      Spring-Tileset_328: 643676615
+      Spring-Tileset_329: -1855957879
+      Spring-Tileset_33: -682385869
+      Spring-Tileset_330: -1241835143
+      Spring-Tileset_331: 1139327099
+      Spring-Tileset_332: 625169890
+      Spring-Tileset_333: -1379891995
+      Spring-Tileset_334: 1106009681
+      Spring-Tileset_335: 413846678
+      Spring-Tileset_336: -249708641
+      Spring-Tileset_337: 1562617398
+      Spring-Tileset_338: 398128066
+      Spring-Tileset_339: -838732710
+      Spring-Tileset_34: -198215627
+      Spring-Tileset_340: -1288039400
+      Spring-Tileset_341: -1706391765
+      Spring-Tileset_342: -1415234466
+      Spring-Tileset_343: 1060091618
+      Spring-Tileset_344: -1377110653
+      Spring-Tileset_345: 2094910070
+      Spring-Tileset_346: -2135446562
+      Spring-Tileset_347: -699076082
+      Spring-Tileset_348: 930508839
+      Spring-Tileset_349: 429711238
+      Spring-Tileset_35: -415569276
+      Spring-Tileset_350: 2145077862
+      Spring-Tileset_351: 1535956049
+      Spring-Tileset_352: -1428953412
+      Spring-Tileset_353: 724023312
+      Spring-Tileset_354: -1289054416
+      Spring-Tileset_355: -501366135
+      Spring-Tileset_356: 348138024
+      Spring-Tileset_357: 1330278203
+      Spring-Tileset_358: -577976324
+      Spring-Tileset_359: -1856292399
+      Spring-Tileset_36: 1303719212
+      Spring-Tileset_360: -389677722
+      Spring-Tileset_361: -1103313203
+      Spring-Tileset_362: -509399450
+      Spring-Tileset_363: 1464028268
+      Spring-Tileset_364: -1746689474
+      Spring-Tileset_365: 2085419978
+      Spring-Tileset_366: 1359928303
+      Spring-Tileset_367: 241693914
+      Spring-Tileset_368: -101569731
+      Spring-Tileset_369: 903264870
+      Spring-Tileset_37: -1798348518
+      Spring-Tileset_370: -1817280672
+      Spring-Tileset_371: 743260418
+      Spring-Tileset_372: 1199071352
+      Spring-Tileset_373: 700548794
+      Spring-Tileset_374: 973293622
+      Spring-Tileset_375: -733186362
+      Spring-Tileset_376: -531778906
+      Spring-Tileset_377: 625523972
+      Spring-Tileset_378: 387009784
+      Spring-Tileset_379: 674767679
+      Spring-Tileset_38: 173745825
+      Spring-Tileset_380: -1440388644
+      Spring-Tileset_381: -1144756707
+      Spring-Tileset_382: 885726050
+      Spring-Tileset_383: -197028599
+      Spring-Tileset_384: -1209981990
+      Spring-Tileset_385: 988347725
+      Spring-Tileset_386: 2059043528
+      Spring-Tileset_387: -743663270
+      Spring-Tileset_388: 1946603800
+      Spring-Tileset_389: -1076577726
+      Spring-Tileset_39: -254503592
+      Spring-Tileset_390: 738909620
+      Spring-Tileset_391: 2084843372
+      Spring-Tileset_392: -1765825121
+      Spring-Tileset_393: -90521848
+      Spring-Tileset_394: -1450789442
+      Spring-Tileset_395: 199444307
+      Spring-Tileset_396: 1292443667
+      Spring-Tileset_397: -1815219290
+      Spring-Tileset_398: -680154414
+      Spring-Tileset_399: -189921887
+      Spring-Tileset_4: -189432754
+      Spring-Tileset_40: 1740792220
+      Spring-Tileset_400: 396764710
+      Spring-Tileset_401: 1562415225
+      Spring-Tileset_402: -1936208057
+      Spring-Tileset_403: 473155131
+      Spring-Tileset_404: 1104290792
+      Spring-Tileset_405: 966943058
+      Spring-Tileset_406: -1508300726
+      Spring-Tileset_407: 743057786
+      Spring-Tileset_408: -370122321
+      Spring-Tileset_409: -36099919
+      Spring-Tileset_41: 1053344603
+      Spring-Tileset_410: -1180953580
+      Spring-Tileset_411: -610531817
+      Spring-Tileset_412: -1222827775
+      Spring-Tileset_413: -1766486041
+      Spring-Tileset_414: 989865412
+      Spring-Tileset_415: -210891239
+      Spring-Tileset_416: 505678474
+      Spring-Tileset_417: 792351975
+      Spring-Tileset_418: 2126267786
+      Spring-Tileset_419: -390244019
+      Spring-Tileset_42: -581921862
+      Spring-Tileset_420: -863958762
+      Spring-Tileset_421: 28440756
+      Spring-Tileset_422: -1339289619
+      Spring-Tileset_423: -446444768
+      Spring-Tileset_424: 1595282377
+      Spring-Tileset_425: 368819249
+      Spring-Tileset_426: -1284952827
+      Spring-Tileset_427: 802552359
+      Spring-Tileset_428: 991833519
+      Spring-Tileset_429: 1365845406
+      Spring-Tileset_43: -2003513823
+      Spring-Tileset_430: 755062295
+      Spring-Tileset_44: -1910554609
+      Spring-Tileset_45: -1399146160
+      Spring-Tileset_46: -1377880758
+      Spring-Tileset_47: 1608878579
+      Spring-Tileset_48: 1531897898
+      Spring-Tileset_49: 987262076
+      Spring-Tileset_5: 149550700
+      Spring-Tileset_50: 423542887
+      Spring-Tileset_51: 1006886591
+      Spring-Tileset_52: -1442893732
+      Spring-Tileset_53: 1835326617
+      Spring-Tileset_54: 182365274
+      Spring-Tileset_55: 502073919
+      Spring-Tileset_56: 28994151
+      Spring-Tileset_57: -1760715197
+      Spring-Tileset_58: -1196459869
+      Spring-Tileset_59: 453387662
+      Spring-Tileset_6: 361749007
+      Spring-Tileset_60: -1749237066
+      Spring-Tileset_61: -72048565
+      Spring-Tileset_62: 287518349
+      Spring-Tileset_63: 2018955050
+      Spring-Tileset_64: -514071796
+      Spring-Tileset_65: 1924880802
+      Spring-Tileset_66: -15139821
+      Spring-Tileset_67: 157841876
+      Spring-Tileset_68: 603192503
+      Spring-Tileset_69: -2016612418
+      Spring-Tileset_7: -47810715
+      Spring-Tileset_70: -654146355
+      Spring-Tileset_71: 835082546
+      Spring-Tileset_72: 331792724
+      Spring-Tileset_73: -202711779
+      Spring-Tileset_74: 1967900072
+      Spring-Tileset_75: 953855157
+      Spring-Tileset_76: -1265993671
+      Spring-Tileset_77: 292963057
+      Spring-Tileset_78: 1881912683
+      Spring-Tileset_79: 470534856
+      Spring-Tileset_8: 1106109422
+      Spring-Tileset_80: -1627022812
+      Spring-Tileset_81: 514306389
+      Spring-Tileset_82: -558652423
+      Spring-Tileset_83: 885956613
+      Spring-Tileset_84: -656222855
+      Spring-Tileset_85: 1082965905
+      Spring-Tileset_86: -1945260306
+      Spring-Tileset_87: -2002614844
+      Spring-Tileset_88: -352777516
+      Spring-Tileset_89: 440239315
+      Spring-Tileset_9: -280848593
+      Spring-Tileset_90: 217225163
+      Spring-Tileset_91: -618321298
+      Spring-Tileset_92: -622348399
+      Spring-Tileset_93: 2143121478
+      Spring-Tileset_94: 1852132235
+      Spring-Tileset_95: 954671929
+      Spring-Tileset_96: -479835768
+      Spring-Tileset_97: 426012262
+      Spring-Tileset_98: 1451778244
+      Spring-Tileset_99: -216663020
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1236 @@
+fileFormatVersion: 2
+guid: 7218ba13ed7c45a40b1982dfd72b1336
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixel_16_woods_9
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 36
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8849a7f590cb5b54e86567a6d03a0bad
+      internalID: 1958232714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_10
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 36
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b89e4d41139a6248bb805c6a2b5299b
+      internalID: 544925059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_27
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 144
+        width: 16
+        height: 12
+      alignment: 9
+      pivot: {x: 0.5, y: 0.084999084}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8403decc5aef1d44da3068d52c0065e5
+      internalID: -1000331658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_28
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 144
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95962dd28a60f4642850a7a97aeef6b5
+      internalID: -929247128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_43
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 145
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe878e799b7bc9140ac180ee53d92c8a
+      internalID: -935350913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_57
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 127
+        width: 15
+        height: 14
+      alignment: 9
+      pivot: {x: 0.499999, y: 0.12395913}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0dfb4635f56e2544ba8fe463d6fe368
+      internalID: 1479849662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_58
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 128
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 557b3cad3226eb54a80d31d434575252
+      internalID: 883344771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_71
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 113
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d4432d28e83d0a44bc9aa1dfb89d997
+      internalID: -960000855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_72
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 112
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18f63d7aeb3e7ff4da898b343f29af55
+      internalID: 1132652545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_73
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 115
+        width: 60
+        height: 68
+      alignment: 9
+      pivot: {x: 0.51127017, y: 0.057486925}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3263b8735c4f7c04cb3ca83db98e656e
+      internalID: 707286133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_75
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 111
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156b77c2fe3ba3b4b9cdabc6f78f8cb8
+      internalID: -766866974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_78
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 207fcec8cee31f64a9cbc0c27fa27ddf
+      internalID: -1583557533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_81
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 100
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b9c43086b10184a8b74305763fa4dd
+      internalID: -1092791287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_84
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 97
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9380b3a5980b59048b29337d81f1100e
+      internalID: -1926417556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_85
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 128
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99004918aeb7bbf42901ada093b45acb
+      internalID: 370263428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_95
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 79
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff878435c37921d458785b293904e786
+      internalID: -351138083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_111
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 64
+        width: 25
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5321362, y: 0.079473495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd0090b6f92b74846a7cda2a2c57d87e
+      internalID: 581654188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_125
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 64
+        width: 30
+        height: 37
+      alignment: 9
+      pivot: {x: 0.48111776, y: 0.086646825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d63cf0599cbfe44e9062c72bfee3501
+      internalID: -1336369010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_139
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 48
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de872d3b41d1b1a4b9ac7386252fab50
+      internalID: -156740824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_140
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 48
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8e8aff38bbfe2045bbb3529c1f9a0fd
+      internalID: -1321184709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_141
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 48
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2fa74b023a720f41a18193adba045fd
+      internalID: -716994432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_163
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 15
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b917d76c3fae58459c0c85e1869de70
+      internalID: -1603424519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_168
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 76
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d11cb7ad71946e428389e51fd269a05
+      internalID: 2079023519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_0
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b85397625b633419651f59146e3f8d
+      internalID: -1065473621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_1
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 76
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb17ecd4a3abb1041a6d38b5ada9d64f
+      internalID: 471638227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_2
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 76
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c0df79550237f243866ee01f4baebc7
+      internalID: 549740192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_3
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 76
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b23422daa17ea4a42b5f6a54c9ef14b0
+      internalID: 523078714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_4
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 56
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d9c0f9d9407ab042ac964d05b9e53a3
+      internalID: 1296074910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_5
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 56
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2ca7b7c50f3c8544ba89004cf20951e
+      internalID: 2048659880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_6
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 56
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 665a464d8c656df479b6e283769c4347
+      internalID: -617299242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_7
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 56
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b638ea004cdc09c47899aca300d430dc
+      internalID: -2110250990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 36
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8106c26c7da416458290d1df9396e91
+      internalID: 919473549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_11
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 36
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc835b47a278d24a9e867945e2637b7
+      internalID: -285476033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_12
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14d8d4b8d4e63874cb2e3d14b306b963
+      internalID: 1867166324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_13
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 16
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdd674c99806f8d4d8d517008db3b5f4
+      internalID: -292304657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_14
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 16
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c8053373cbdfc6428d3f54e6c3f1998
+      internalID: 472990092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_15
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 16
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e12548eb34a898d4198c6d3259deee0d
+      internalID: 1814451117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_16
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 46
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 771797158544fe94a8b7d0684c1161eb
+      internalID: -1897691418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_17
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 78
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 000c32e5f24902f4b8766c0c7b4423ab
+      internalID: -614462255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_18
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 46
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7647dd8bf546f8b43be5110465b01e7b
+      internalID: -215967753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_19
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 76
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5bd572bf375d7448845bc71eff869f6
+      internalID: 1192875724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_20
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 46
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b04dc708b79bc46b70e63a8da62bd3
+      internalID: 157915667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_16_woods_21
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 16
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87e30220e82a58543adb3d22d71b81a0
+      internalID: -1478698521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9375a82a66288004ebe14b575fa5cbcc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":16.0,"y":16.0},"gridSpriteSize":{"x":22.0,"y":12.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      pixel_16_woods_0: -1065473621
+      pixel_16_woods_1: 471638227
+      pixel_16_woods_10: 544925059
+      pixel_16_woods_100: 1557448002
+      pixel_16_woods_101: 1690662696
+      pixel_16_woods_102: -397446823
+      pixel_16_woods_103: -1649982618
+      pixel_16_woods_104: -1193174487
+      pixel_16_woods_105: 909625008
+      pixel_16_woods_106: 1292203945
+      pixel_16_woods_107: 566878987
+      pixel_16_woods_108: 409736746
+      pixel_16_woods_109: -487706698
+      pixel_16_woods_11: -285476033
+      pixel_16_woods_110: 860943112
+      pixel_16_woods_111: 581654188
+      pixel_16_woods_112: -2053677149
+      pixel_16_woods_113: -459991360
+      pixel_16_woods_114: -1590546096
+      pixel_16_woods_115: -243570323
+      pixel_16_woods_116: 1487668215
+      pixel_16_woods_117: 103904765
+      pixel_16_woods_118: -436550370
+      pixel_16_woods_119: 1776056220
+      pixel_16_woods_12: 1867166324
+      pixel_16_woods_120: 277185848
+      pixel_16_woods_121: -730501731
+      pixel_16_woods_122: 231227880
+      pixel_16_woods_123: 1911131930
+      pixel_16_woods_124: 44974348
+      pixel_16_woods_125: -1336369010
+      pixel_16_woods_126: -919830740
+      pixel_16_woods_127: 2019922311
+      pixel_16_woods_128: -1968533670
+      pixel_16_woods_129: 1386186456
+      pixel_16_woods_13: -292304657
+      pixel_16_woods_130: 799942181
+      pixel_16_woods_131: 541684809
+      pixel_16_woods_132: -1222341583
+      pixel_16_woods_133: 1538594162
+      pixel_16_woods_134: -960441018
+      pixel_16_woods_135: 864019496
+      pixel_16_woods_136: -2006720062
+      pixel_16_woods_137: -720323143
+      pixel_16_woods_138: -1375037058
+      pixel_16_woods_139: -156740824
+      pixel_16_woods_14: 472990092
+      pixel_16_woods_140: -1321184709
+      pixel_16_woods_141: -716994432
+      pixel_16_woods_142: 447155348
+      pixel_16_woods_143: -1548449433
+      pixel_16_woods_144: -247300458
+      pixel_16_woods_145: 332815907
+      pixel_16_woods_146: 1347584478
+      pixel_16_woods_147: -56252142
+      pixel_16_woods_148: 499259525
+      pixel_16_woods_149: -268041902
+      pixel_16_woods_15: 1814451117
+      pixel_16_woods_150: 2105420656
+      pixel_16_woods_151: -1265746471
+      pixel_16_woods_152: -322147386
+      pixel_16_woods_153: -1122652822
+      pixel_16_woods_154: 2033671412
+      pixel_16_woods_155: -1644740184
+      pixel_16_woods_156: 567264246
+      pixel_16_woods_157: 580103334
+      pixel_16_woods_158: -274609750
+      pixel_16_woods_159: -2015693565
+      pixel_16_woods_16: -1897691418
+      pixel_16_woods_160: -1438826103
+      pixel_16_woods_161: -728857008
+      pixel_16_woods_162: 959261670
+      pixel_16_woods_163: -1603424519
+      pixel_16_woods_164: -1710459375
+      pixel_16_woods_165: 2032170216
+      pixel_16_woods_166: 1270236426
+      pixel_16_woods_167: -1070446112
+      pixel_16_woods_168: 2079023519
+      pixel_16_woods_169: -1146348965
+      pixel_16_woods_17: -614462255
+      pixel_16_woods_170: 2113898879
+      pixel_16_woods_18: -215967753
+      pixel_16_woods_19: 1192875724
+      pixel_16_woods_2: 549740192
+      pixel_16_woods_20: 157915667
+      pixel_16_woods_21: -1478698521
+      pixel_16_woods_22: -1588599001
+      pixel_16_woods_23: 665748323
+      pixel_16_woods_24: -986513099
+      pixel_16_woods_25: -1359334256
+      pixel_16_woods_26: 58940170
+      pixel_16_woods_27: -1000331658
+      pixel_16_woods_28: -929247128
+      pixel_16_woods_29: -830697673
+      pixel_16_woods_3: 523078714
+      pixel_16_woods_30: -2077866345
+      pixel_16_woods_31: 1909997802
+      pixel_16_woods_32: 771807385
+      pixel_16_woods_33: -1808800807
+      pixel_16_woods_34: -1506429589
+      pixel_16_woods_35: 276842259
+      pixel_16_woods_36: 33844052
+      pixel_16_woods_37: -1516104687
+      pixel_16_woods_38: 627359241
+      pixel_16_woods_39: -475541605
+      pixel_16_woods_4: 1296074910
+      pixel_16_woods_40: 1695402723
+      pixel_16_woods_41: 986042215
+      pixel_16_woods_42: -1538754205
+      pixel_16_woods_43: -935350913
+      pixel_16_woods_44: 458728189
+      pixel_16_woods_45: 1636581050
+      pixel_16_woods_46: 1311036808
+      pixel_16_woods_47: -959799945
+      pixel_16_woods_48: 1023051105
+      pixel_16_woods_49: -1944104960
+      pixel_16_woods_5: 2048659880
+      pixel_16_woods_50: 264130456
+      pixel_16_woods_51: 510937935
+      pixel_16_woods_52: -1518194544
+      pixel_16_woods_53: -672719586
+      pixel_16_woods_54: -350818011
+      pixel_16_woods_55: -767262457
+      pixel_16_woods_56: 784627237
+      pixel_16_woods_57: 1479849662
+      pixel_16_woods_58: 883344771
+      pixel_16_woods_59: 622871174
+      pixel_16_woods_6: -617299242
+      pixel_16_woods_60: 803317889
+      pixel_16_woods_61: 266730465
+      pixel_16_woods_62: -984424745
+      pixel_16_woods_63: -249218357
+      pixel_16_woods_64: -180516090
+      pixel_16_woods_65: -712820189
+      pixel_16_woods_66: 1889793184
+      pixel_16_woods_67: 359877303
+      pixel_16_woods_68: 133134338
+      pixel_16_woods_69: 37789310
+      pixel_16_woods_7: -2110250990
+      pixel_16_woods_70: -1860543192
+      pixel_16_woods_71: -960000855
+      pixel_16_woods_72: 1132652545
+      pixel_16_woods_73: 707286133
+      pixel_16_woods_74: 418674811
+      pixel_16_woods_75: -766866974
+      pixel_16_woods_76: -113495281
+      pixel_16_woods_77: -972888435
+      pixel_16_woods_78: -1583557533
+      pixel_16_woods_79: -104025126
+      pixel_16_woods_8: 919473549
+      pixel_16_woods_80: -845356472
+      pixel_16_woods_81: -1092791287
+      pixel_16_woods_82: -305381985
+      pixel_16_woods_83: 1805786200
+      pixel_16_woods_84: -1926417556
+      pixel_16_woods_85: 370263428
+      pixel_16_woods_86: 276559440
+      pixel_16_woods_87: -1620182256
+      pixel_16_woods_88: 1334901408
+      pixel_16_woods_89: -1356219255
+      pixel_16_woods_9: 1958232714
+      pixel_16_woods_90: 72448019
+      pixel_16_woods_91: 1795671230
+      pixel_16_woods_92: 1911514252
+      pixel_16_woods_93: 1227490798
+      pixel_16_woods_94: 819291035
+      pixel_16_woods_95: -351138083
+      pixel_16_woods_96: 948540471
+      pixel_16_woods_97: 768256385
+      pixel_16_woods_98: -1793882023
+      pixel_16_woods_99: -1283689293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
